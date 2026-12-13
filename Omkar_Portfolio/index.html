@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Omkar Hajare</title>
+
+    <!-- Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="style.css">
+
+   
+    <script>document.documentElement.classList.add('js')</script>
+
+  
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="progress"></div>
+
+    <!-- MENU BAR -->
+    <header>
+        <div class="nav">
+
+            <!-- Logo -->
+            <a class="logo" href="index.html">Omkar<span>Hajare</span></a>
+
+            <!-- Mobile var dista ha Menu button -->
+            <button class="nav-toggle" aria-expanded="false" aria-label="Menu">Menu</button>
+
+            <!-- Pages  links -->
+            <ul class="nav-links">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="contactme.html">Contact Me</a></li>
+            </ul>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION  -->
+    <div class="hero">
+
+        
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="blob b3"></div>
+
+        <div class="hero-inner">
+
+            <div class="hero-text">
+                <div style="color:#b3b8e0">Hello, I'm</div>
+                <h1>Omkar <em>Hajare</em></h1>
+
+                <div class="role">
+                    <span class="typing" data-roles="Python Developer|Backend Developer|B.Tech CSE Student"></span>
+                </div>
+
+                <p>Computer Science and Engineering student who builds data-driven applications, integrates APIs and optimizes database queries. Looking for Python and backend developer roles.</p>
+
+                <!-- Buttons -->
+                <a class="btn" href="projects.html">View my projects</a>
+                <a class="btn alt" href="contactme.html">Contact me</a>
+                <a class="btn alt" href="resume.pdf" download>Download resume</a>
+            </div>
+
+            <!-- Right side: photo + floating chips -->
+            <div class="photo-wrap">
+                <div class="photo">OH<img src="photo.jpg" alt="Photo of Omkar Hajare" onerror="this.remove()"></div>
+                <span class="chip c1">Python</span>
+                <span class="chip c2">SQL</span>
+                <span class="chip c3">Backend</span>
+            </div>
+
+        </div>
+    </div>
+
+
+    <main>
+
+        <div class="stats">
+<div class="stat reveal"><b class="count" data-count="2">0</b><span>Internships</span></div>
+<div class="stat reveal d1"><b class="count" data-count="3">0</b><span>Projects</span></div>
+<div class="stat reveal d2"><b class="count" data-count="3">0</b><span>Quiz wins</span></div>
+</div>
+
+        <!-- ===== LINKS TO OTHER PAGES ===== -->
+        <section style="margin-top:60px">
+            <h2 class="reveal">Explore my portfolio</h2>
+
+            <div class="grid">
+                <a class="card reveal" href="aboutme.html" style="text-decoration:none">
+                    <h3>About Me</h3>
+                    <p>My education and what I enjoy.</p>
+                </a>
+
+                <a class="card reveal d1" href="skills.html" style="text-decoration:none">
+                    <h3>Skills</h3>
+                    <p>Technologies and tools I work with.</p>
+                </a>
+
+                <a class="card reveal d2" href="projects.html" style="text-decoration:none">
+                    <h3>Projects</h3>
+                    <p>Things I have built so far.</p>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer>&copy; 2026 Omkar Hajare &middot; Made with HTML, CSS &amp; JavaScript</footer>
+
+    <!-- ===== BACK TO TOP BUTTON ===== -->
+    <button class="to-top" aria-label="Back to top">&uarr;</button>
+
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Me | Omkar Hajare</title>
+
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script>document.documentElement.classList.add('js')</script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="progress"></div>
+
+    <!-- MENU BAR  -->
+    <header>
+        <div class="nav">
+
+            <!-- Logo -->
+            <a class="logo" href="index.html">Omkar<span>Hajare</span></a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-label="Menu">Menu</button>
+
+            <!-- Pages  links -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a class="active" href="contactme.html">Contact Me</a></li>
+            </ul>
+
+        </div>
+    </header>
+
+
+    <!--PAGE TITLE-->
+    <div class="banner">
+        <div class="blob"></div>
+        <div class="in">
+            <h1>Contact Me</h1>
+            <p>Have a question or an opportunity? Write to me.</p>
+        </div>
+    </div>
+
+
+    <main>
+        <div class="grid">
+
+            <!--  MY DETAILS  -->
+            <section class="card info reveal">
+                <h2>My details</h2>
+                <p><b>Email</b> <a href="mailto:hajareomkar35@gmail.com">hajareomkar35@gmail.com</a></p>
+<p><b>Phone</b> +91 7448261486</p>
+<p><b>Location</b> Kolhapur, Maharashtra</p>
+<p><b>GitHub</b> <a href="https://github.com/OmkarHajare18" target="_blank" rel="noopener">github.com/OmkarHajare18</a></p>
+<!-- Add your LinkedIn profile link here -->
+            </section>
+
+            <!--  MESSAGE FORM-->
+            <section class="card reveal d1">
+                <h2>Send a message</h2>
+
+                <form action="mailto:hajareomkar35@gmail.com" method="post" enctype="text/plain">
+                    <label for="n">Name</label>
+                    <input id="n" name="name" type="text" required>
+
+                    <label for="e">Email</label>
+                    <input id="e" name="email" type="email" required>
+
+                    <label for="m">Message</label>
+                    <textarea id="m" name="message" rows="5" required></textarea>
+
+                    <br><br>
+                    <button class="btn" type="submit">Send message</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer>&copy; 2026 Omkar Hajare &middot; Made with HTML, CSS &amp; JavaScript</footer>
+
+    <!-- ===== BACK TO TOP BUTTON ===== -->
+    <button class="to-top" aria-label="Back to top">&uarr;</button>
+
+</body>
+
+</html>
