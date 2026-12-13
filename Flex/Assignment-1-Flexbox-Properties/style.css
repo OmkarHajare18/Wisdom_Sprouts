@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 25px;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.flex-box {
+    display: flex;
+    background-color: #002244;
+    padding: 15px;
+    gap: 10px;
+    min-height: 100px;
+}
+
+.flex-box div {
+    background-color: #0878d1;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* 1. Flex Direction */
+.direction {
+    flex-direction: row;
+}
+
+/* 2. Justify Content */
+.justify {
+    justify-content: space-around;
+}
+
+/* 3. Flex Grow */
+.grow div:nth-child(2) {
+    flex-grow: 1;
+}
+
+/* 4. Flex Shrink */
+.shrink div {
+    flex-shrink: 1;
+    flex-basis: 300px;
+}
+
+.shrink div:nth-child(2) {
+    flex-shrink: 0;
+    background-color: #399b78;
+}
+
+/* 5. Flex Wrap */
+.wrap {
+    flex-wrap: wrap;
+}
+
+.wrap div {
+    flex: 0 0 150px;
+}
+
+/* 6. Flex Basis */
+.basis div {
+    flex-basis: 200px;
+}
+
+/* 7. Align Self */
+.align-self {
+    height: 180px;
+}
+
+.align-self div:nth-child(2) {
+    align-self: flex-end;
+    background-color: #399b78;
+}
+
+/* 8. Align Content */
+.align-content {
+    height: 300px;
+    flex-wrap: wrap;
+    align-content: space-around;
+}
+
+.align-content div {
+    flex: 0 0 30%;
+}
